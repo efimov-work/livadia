@@ -14,7 +14,11 @@ export default function RequestDialog() {
             if (!(event.target instanceof Element)) return;
             const trigger = event.target.closest<HTMLElement>('[data-request]');
             if (!trigger || !dialog.current) return;
+            if (dialog.current.open) return;
             returnFocus = trigger;
+            const form = dialog.current.querySelector('form');
+            form?.reset();
+            form?.querySelector<HTMLInputElement>('input[name="phone"]')?.setCustomValidity('');
             setInterest(trigger.dataset.request || 'Подбор квартиры');
             setNote('');
             dialog.current.showModal();
@@ -39,7 +43,7 @@ export default function RequestDialog() {
         const data = new FormData(form);
         const phone = String(data.get('phone') || '');
         const phoneInput = form.elements.namedItem('phone') as HTMLInputElement;
-        phoneInput.setCustomValidity(phone.replace(/\D/g, '').length >= 10 ? '' : 'Укажите номер телефона полностью');
+        phoneInput.setCustomValidity(/^\+?[\d ()-]+$/.test(phone) && /^\d{10,15}$/.test(phone.replace(/\D/g, '')) ? '' : 'Укажите номер телефона полностью');
         if (!form.reportValidity()) return;
         const name = String(data.get('name') || '').trim();
         const body = [`Имя: ${name}`, `Телефон: ${phone}`, `Запрос: ${interest}`].join('\n');
@@ -60,9 +64,7 @@ export default function RequestDialog() {
             }}
         >
             <button className="dialog-close" aria-label="Закрыть окно" onClick={() => dialog.current?.close()}>×</button>
-            <p className="eyebrow">Персональный подбор</p>
-            <h2 id="request-title">Найдём вашу<br /><em>квартиру в Ялте.</em></h2>
-            <p className="dialog-interest">{interest}</p>
+            <h2 id="request-title">{interest}</h2>
             <form onSubmit={submit}>
                 <label>
                     Ваше имя

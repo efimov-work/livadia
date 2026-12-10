@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { asset } from '@/lib/asset';
 import { CONTACTS, NAV } from '@/lib/content';
 
-export default function Footer({ guide = false }: { guide?: boolean }) {
+export default function Footer() {
     return (
         <footer className="footer">
             <div className="container footer-grid">
@@ -10,10 +10,8 @@ export default function Footer({ guide = false }: { guide?: boolean }) {
                     <img src={asset('/assets/brand/livadia-logo.svg')} alt="" width="356" height="65" loading="lazy" />
                 </a>
                 <nav aria-label="Разделы сайта">
-                    {NAV.map((item) => guide
-                        ? <Link key={item.href} href={`/${item.href}`}>{item.label}</Link>
-                        : <a key={item.href} href={item.href}>{item.label}</a>)}
-                    <Link href="/guide">Гид покупателя</Link>
+                    {NAV.map((item) => <Link key={item.href} href={item.href}>{item.label}</Link>)}
+                    <Link href="/site-map">Карта сайта</Link>
                 </nav>
                 <div className="footer-contacts">
                     <a href={CONTACTS.phoneHref}>{CONTACTS.phone}</a>

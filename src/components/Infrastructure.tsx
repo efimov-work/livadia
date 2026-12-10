@@ -25,17 +25,15 @@ export default function Infrastructure() {
         <section className="infrastructure section" id="infrastructure" aria-labelledby="infrastructure-title">
             <div className="container infrastructure-head">
                 <div data-reveal="mask">
-                    <p className="eyebrow">Благоустройство и сервис</p>
-                    <h2 id="infrastructure-title">Курортный ритм<br />круглый год</h2>
+                    <h2 id="infrastructure-title">Что предусмотрено проектом</h2>
                 </div>
-                <p data-reveal>Инфраструктура для восстановления, семейных дней и встреч с друзьями. Не покидая территорию.</p>
+                <p data-reveal>Выберите, что хотите посмотреть.</p>
             </div>
             <div className="infra-panel" id="infra-panel" role="tabpanel" aria-labelledby={`infra-tab-${active}`} key={active}>
                 <img src={asset(item.image)} alt={item.alt} loading="eager" decoding="async" />
                 <div className="infra-shade" />
                 <div className="container infra-inner">
                     <div className="infra-copy">
-                        <p className="eyebrow eyebrow-light">{item.eyebrow}</p>
                         <h3>{item.title}</h3>
                         <p>{item.text}</p>
                     </div>
@@ -58,7 +56,7 @@ export default function Infrastructure() {
                         tabIndex={active === index ? 0 : -1}
                         onClick={() => setActive(index)}
                     >
-                        <span>0{index + 1}</span>{entry.title}
+                        {entry.title}
                     </button>
                 ))}
             </div>

@@ -19,7 +19,7 @@ export default function GuidePage() {
     };
 
     return (
-        <main id="guide-main">
+        <main id="main">
             <section className="guide-overview">
                 <div className="container guide-overview-grid">
                     <div>

@@ -54,12 +54,17 @@ export default async function ArticlePage({ params }: Props) {
     const image = guideImages[article.slug];
     const plan = guidePlans[article.slug];
     const details = article.homeSection
-        ? ({ '#apartments': 'Квартиры проекта', '#architecture': 'Архитектура проекта', '#infrastructure': 'Инфраструктура проекта', '#location': 'Расположение комплекса' } as const)[article.homeSection]
+        ? ({
+            '#apartments': { href: '/apartments', text: 'Квартиры проекта' },
+            '#architecture': { href: '/about#architecture', text: 'Архитектура проекта' },
+            '#infrastructure': { href: '/infrastructure', text: 'Инфраструктура проекта' },
+            '#location': { href: '/location', text: 'Расположение комплекса' }
+        } as const)[article.homeSection]
         : null;
     const json = articleJsonLd(article, image ?? plan);
 
     return (
-        <main id="guide-main">
+        <main id="main">
             <article className="container guide-article">
                 <nav className="guide-crumbs" aria-label="Путь к странице">
                     <Link href="/">Главная</Link>
@@ -73,11 +78,16 @@ export default async function ArticlePage({ params }: Props) {
                 </header>
                 {image && <ArticleImage image={image} />}
                 <div className="guide-column">
+                    <nav className="guide-outline" aria-label="Содержание статьи">
+                        <p>В этой статье</p>
+                        <ul>{article.sections.map((section, index) => <li key={section.title}><a href={`#part-${index + 1}`}>{section.title}</a></li>)}</ul>
+                    </nav>
                     {article.sections.map((section, index) => (
-                        <section className="guide-paragraph" key={section.title}>
+                        <section className="guide-paragraph" id={`part-${index + 1}`} key={section.title}>
                             <h2>{section.title}</h2>
                             <p>{section.text}</p>
                             {index === 0 && plan && <ArticleImage image={plan} />}
+                            {index === 0 && article.slug === 'ceny' && <Link className="text-link" href="/purchase">Запросить цены и условия</Link>}
                         </section>
                     ))}
                     <section className="guide-checklist">
@@ -85,8 +95,8 @@ export default async function ArticlePage({ params }: Props) {
                         <ul>{article.checklist.map((item) => <li key={item}>{item}</li>)}</ul>
                     </section>
                     <div className="guide-actions">
-                        <Link className="button button-blue" href="/#contact">Связаться с отделом продаж</Link>
-                        {article.homeSection && details && <Link className="text-link" href={`/${article.homeSection}`}>{details}</Link>}
+                        <Link className="button button-blue" href="/contacts">Связаться с отделом продаж</Link>
+                        {details && <Link className="text-link" href={details.href}>{details.text}</Link>}
                     </div>
                     <section className="guide-sources">
                         <h2>Источники</h2>

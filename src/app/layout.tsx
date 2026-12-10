@@ -1,5 +1,10 @@
 import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
+import Footer from '@/components/Footer';
+import Header from '@/components/Header';
+import Motion from '@/components/Motion';
+import PageTransition from '@/components/PageTransition';
+import RequestDialog from '@/components/RequestDialog';
 import {
     absolute,
     DESCRIPTION,
@@ -14,6 +19,7 @@ import {
 } from '@/lib/seo';
 import './globals.css';
 import './responsive.css';
+import './site-pages.css';
 
 const circe = localFont({
     src: [
@@ -61,7 +67,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <html lang="ru" className={circe.variable} suppressHydrationWarning>
             <body>
                 <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
-                {children}
+                <div className="site" id="top">
+                    <a className="skip-link" href="#main">К содержанию</a>
+                    <Header />
+                    <PageTransition>{children}</PageTransition>
+                    <Footer />
+                    <RequestDialog />
+                    <Motion />
+                </div>
             </body>
         </html>
     );

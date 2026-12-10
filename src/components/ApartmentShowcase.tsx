@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef, useState } from 'react';
+import { sources } from '@/lib/guide/model';
 import { asset } from '@/lib/asset';
 import { APARTMENTS } from '@/lib/content';
 
@@ -29,10 +30,9 @@ export default function ApartmentShowcase() {
         <section className="apartments section" id="apartments" aria-labelledby="apartments-title">
             <div className="container apartments-head">
                 <div data-reveal="mask">
-                    <p className="eyebrow">Планировочные решения</p>
-                    <h2 id="apartments-title">Пространство<br />для вашей жизни</h2>
+                    <h2 id="apartments-title">Примеры планировок</h2>
                 </div>
-                <p data-reveal>От компактных студий для отдыха до семейных резиденций с просторными террасами.</p>
+                <p data-reveal>Площади указаны по презентации. Чтобы сверить параметры конкретной квартиры, запросите её план у отдела продаж.</p>
             </div>
             <div className="container apartment-tabs" role="tablist" aria-label="Типы квартир" onKeyDown={onKeyDown} data-reveal>
                 {APARTMENTS.map((entry, index) => (
@@ -46,7 +46,7 @@ export default function ApartmentShowcase() {
                         tabIndex={active === index ? 0 : -1}
                         onClick={() => select(index)}
                     >
-                        <span>0{index + 1}</span><span className="apartment-tab-label">{entry.title}<small>{entry.size}</small></span>
+                        <span className="apartment-tab-label">{entry.title}<small>{entry.size}</small></span>
                     </button>
                 ))}
             </div>
@@ -57,7 +57,7 @@ export default function ApartmentShowcase() {
                         <p className="eyebrow">{item.title}</p>
                         <p className="apartment-size">{item.size}</p>
                         <p>{item.text}</p>
-                        <button className="text-link" data-request={`Подбор: ${item.title}`}>Узнать о доступных <span aria-hidden="true">↗</span></button>
+                        <button className="text-link" data-request={`Подбор: ${item.title}`}>Запросить цену и наличие <span aria-hidden="true">↗</span></button>
                     </div>
                     <div className="apartment-nav">
                         <button aria-label="Предыдущая планировка" onClick={() => select((active - 1 + APARTMENTS.length) % APARTMENTS.length)}>←</button>
@@ -71,8 +71,8 @@ export default function ApartmentShowcase() {
                 </div>
             </div>
             <div className="container apartment-bottom" data-reveal>
-                <p>В продаже также представлены квартиры площадью до 443 м², семейные резиденции и уникальные форматы с террасами.</p>
-                <button className="button button-blue" data-request="Каталог планировок">Получить каталог планировок <span aria-hidden="true">↗</span></button>
+                <p>Откройте каталог застройщика, чтобы посмотреть конкретные квартиры по корпусу и этажу.</p>
+                <a className="button button-blue" href={sources.catalog.url}>Каталог застройщика <span aria-hidden="true">↗</span></a>
             </div>
         </section>
     );

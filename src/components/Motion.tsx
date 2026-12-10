@@ -1,10 +1,11 @@
 'use client';
 
 import { useEffect } from 'react';
-import { asset } from '@/lib/asset';
-import { APARTMENTS, INFRASTRUCTURE } from '@/lib/content';
+import { usePathname } from 'next/navigation';
 
 export default function Motion() {
+    const pathname = usePathname();
+
     useEffect(() => {
         const reduced = matchMedia('(prefers-reduced-motion: reduce)');
         const revealObserver = new IntersectionObserver(
@@ -42,17 +43,6 @@ export default function Motion() {
             else counterObserver.observe(element);
         });
 
-        const sections = [...document.querySelectorAll<HTMLElement>('main section[id]')];
-        const navigationObserver = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (!entry.isIntersecting) return;
-                document.querySelectorAll('.desktop-nav a').forEach((link) => {
-                    link.classList.toggle('is-active', link.getAttribute('href') === `#${entry.target.id}`);
-                });
-            });
-        }, { rootMargin: '-30% 0px -60% 0px' });
-        sections.forEach((section) => navigationObserver.observe(section));
-
         const parallax = [...document.querySelectorAll<HTMLElement>('[data-parallax]')];
         let ticking = false;
         const update = () => {
@@ -78,40 +68,12 @@ export default function Motion() {
         addEventListener('resize', update, { passive: true });
         update();
 
-        const sources = [
-            ...INFRASTRUCTURE.map((item) => item.image),
-            ...APARTMENTS.flatMap((item) => [item.image, item.plan])
-        ];
-        const preloaded = new Set<string>();
-        const preloadImages = () => {
-            sources.forEach((source) => {
-                const url = asset(source);
-                if (preloaded.has(url)) return;
-                preloaded.add(url);
-                const image = new Image();
-                image.decoding = 'async';
-                image.src = url;
-            });
-        };
-        let idleCallback: number | undefined;
-        let fallbackTimer: ReturnType<typeof setTimeout> | undefined;
-        const schedulePreload = () => {
-            if ('requestIdleCallback' in window) idleCallback = window.requestIdleCallback(preloadImages, { timeout: 2000 });
-            else fallbackTimer = setTimeout(preloadImages, 1200);
-        };
-        if (document.readyState === 'complete') schedulePreload();
-        else addEventListener('load', schedulePreload, { once: true });
-
         return () => {
             revealObserver.disconnect();
             counterObserver.disconnect();
-            navigationObserver.disconnect();
             removeEventListener('scroll', update);
             removeEventListener('resize', update);
-            removeEventListener('load', schedulePreload);
-            if (idleCallback !== undefined) window.cancelIdleCallback(idleCallback);
-            if (fallbackTimer !== undefined) clearTimeout(fallbackTimer);
         };
-    }, []);
+    }, [pathname]);
     return null;
 }
