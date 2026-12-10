@@ -1,0 +1,56 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-fc3b64d9ff4a32a7.js"
+3:"static/chunks/app/layout-49783aff6bfea5e6.js"
+4:I[8481,["500","$2","177","$3"],"default"]
+5:I[3770,["500","$2","177","$3"],"default"]
+6:I[7121,[],""]
+7:I[4581,[],""]
+8:"static/chunks/app/%5Bsection%5D/page-0f9471fff9e9260e.js"
+9:I[8500,["500","$2","910","$8"],""]
+a:I[7793,["500","$2","177","$3"],"default"]
+b:I[9484,["500","$2","177","$3"],"default"]
+18:"ViewportBoundary"
+19:I[484,[],"$18"]
+1a:"MetadataBoundary"
+1b:I[484,[],"$1a"]
+1c:"$Sreact.suspense"
+:HL["/livadia/_next/static/css/6e6bfe72791aa9c7.css","style"]
+:HL["/livadia/assets/images/complex-day.webp","image",{"fetchPriority":"high"}]
+d:X
+10:X
+10:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"interior-page","children":[["$","section",null,{"className":"page-hero","aria-labelledby":"page-title","children":["$","div",null,{"className":"container page-hero-grid","children":[["$","div",null,{"children":[["$","nav",null,{"className":"page-crumbs","aria-label":"Путь к странице","children":[["$","$L9",null,{"href":"/","children":"Главная"}],["$","span",null,{"aria-current":"page","children":"О комплексе"}]]}],["$","h1",null,{"id":"page-title","children":"О комплексе"}],["$","p",null,{"children":"«Новая Ливадия» расположена в посёлке Виноградном в Ялте, рядом с Ливадийским дворцом. Здесь представлены архитектурная концепция и визуализации корпусов."}]]}],["$","img",null,{"src":"/livadia/assets/images/complex-day.webp","alt":"Визуализация корпусов среди зелени","fetchPriority":"high"}]]}]}],[["$","section",null,{"className":"container flow-section detail-copy","id":"architecture","children":["$L12","$L13"]}],"$L14","$L15"]]}],null,"$L16"]}],"p":"$@17","v":null,"s":"$d"}}]]
+e:[["children",{"s":{"n":"section","t":"d","k":"about","s":["_not-found","_global-error","guide","icon.svg","manifest.webmanifest","robots.txt","site-map","sitemap.xml"]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/livadia/_next/static/css/6e6bfe72791aa9c7.css","precedence":"next"}]],["$","html",null,{"lang":"ru","className":"__variable_fde237","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.classList.add('js')"}}],["$","div",null,{"className":"site","id":"top","children":[["$","a",null,{"className":"skip-link","href":"#main","children":"К содержанию"}],["$","$L4",null,{}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"container footer-grid","children":[["$","a",null,{"className":"brand footer-brand","href":"#top","aria-label":"Новая Ливадия, наверх","children":["$","img",null,{"src":"/livadia/assets/brand/livadia-logo.svg","alt":"","width":"356","height":"65","loading":"lazy"}]}],["$","nav",null,{"aria-label":"Разделы сайта","children":[[["$","$L9","/",{"href":"/","children":"Главная"}],["$","$L9","/apartments",{"href":"/apartments","children":"Квартиры"}],["$","$L9","/about",{"href":"/about","children":"О комплексе"}],["$","$L9","/infrastructure",{"href":"/infrastructure","children":"Инфраструктура"}],["$","$L9","/location",{"href":"/location","children":"Расположение"}],["$","$L9","/purchase",{"href":"/purchase","children":"Покупка"}],["$","$L9","/guide",{"href":"/guide","children":"Гид покупателя"}],["$","$L9","/contacts",{"href":"/contacts","children":"Контакты"}]],["$","$L9",null,{"href":"/site-map","children":"Карта сайта"}]]}],["$","div",null,{"className":"footer-contacts","children":[["$","a",null,{"href":"tel:+78005338752","children":"8 800 533 87 52"}],["$","a",null,{"href":"mailto:info@newlivadia.ru","children":"info@newlivadia.ru"}]]}]]}],["$","div",null,{"className":"container footer-bottom","children":[["$","p",null,{"children":"ГК Таврида Девелопмент"}],["$","p",null,{"children":"Информация на сайте не является публичной офертой. Визуализации показывают возможные видовые характеристики и решения проекта."}],["$","a",null,{"href":"#top","children":"Наверх ↑"}]]}]]}],["$","$La",null,{}],["$","$Lb",null,{}]]}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#283049"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"О комплексе | Новая Ливадия"}],["$","meta","1",{"name":"description","content":"«Новая Ливадия» расположена в посёлке Виноградном в Ялте, рядом с Ливадийским дворцом. Здесь представлены архитектурная концепция и визуализации корпусов."}],["$","meta","2",{"name":"application-name","content":"Новая Ливадия"}],["$","link","3",{"rel":"manifest","href":"/livadia/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","meta","6",{"name":"category","content":"real estate"}],["$","link","7",{"rel":"canonical","href":"https://efimov-work.github.io/livadia/about/"}],["$","meta","8",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","9",{"property":"og:title","content":"О комплексе | Новая Ливадия"}],"$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}],null]}],"$L2b"]}],"p":"$@2c","v":null,"s":"$d"}},"a":"$@2d","u":"$@2e","b":"j4psJJec_M30CtXXJV-Mm"}
+2f:I[2196,["500","$2","910","$8"],"default"]
+30:I[484,[],"OutletBoundary"]
+32:I[6869,[],"IconMark"]
+12:["$","h2",null,{"children":"Архитектура"}]
+13:["$","div",null,{"children":[["$","p",null,{"children":"Панорамное остекление, террасы и лоджии задают внешний вид корпусов. Ориентация окон и вид зависят от корпуса, этажа и расположения квартиры."}],["$","p",null,{"children":"Концепцию разработали под руководством архитектора Филиппа Никандрова. В портфолио девелопера опубликованы сведения о проекте и команде."}],["$","a",null,{"className":"text-link","href":"https://tavrida-development.ru/new_livadia/","children":["Карточка проекта у девелопера ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]
+14:["$","section",null,{"className":"container flow-section gallery-section","aria-labelledby":"gallery-title","children":[["$","h2",null,{"id":"gallery-title","children":"Визуализации комплекса"}],["$","$L2f",null,{"photos":[{"path":"/assets/images/complex-day.webp","title":"Корпуса днём"},{"path":"/assets/images/complex-sunset.webp","title":"Корпуса на закате"},{"path":"/assets/images/architecture.webp","title":"Фасады и остекление"},{"path":"/assets/images/entrance.webp","title":"Входная группа"},{"path":"/assets/images/lobby.webp","title":"Лобби"},{"path":"/assets/images/terrace.webp","title":"Терраса"}]}]]}]
+15:["$","section",null,{"className":"container flow-section related-guides","children":[["$","h2",null,{"children":"Гид покупателя"}],["$","ul",null,{"className":"article-links","children":[["$","li","arhitektura",{"children":["$","$L9",null,{"href":"/guide/arhitektura","children":[["$","strong",null,{"children":"Архитектура корпусов «Новой Ливадии»"}],["$","span",null,{"children":"Какие решения заявлены для остекления, фасадов, лобби и террас и что они означают при выборе квартиры."}]]}]}],["$","li","vid-na-more",{"children":["$","$L9",null,{"href":"/guide/vid-na-more","children":[["$","strong",null,{"children":"Как выбрать квартиру с видом на море в «Новой Ливадии»"}],["$","span",null,{"children":"Что проверять в видовом лоте на склоне Виноградного. Ориентация, этаж, проём окна и застройка перед домом."}]]}]}],["$","li","sroki-stroitelstva",{"children":["$","$L9",null,{"href":"/guide/sroki-stroitelstva","children":[["$","strong",null,{"children":"Ход строительства и сроки сдачи «Новой Ливадии»"}],["$","span",null,{"children":"Как проверить этапы строительства, плановый ввод дома и дату передачи ключей по нужному корпусу."}]]}]}]]}]]}]
+16:["$","$L30",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
+1d:["$","meta","10",{"property":"og:description","content":"«Новая Ливадия» расположена в посёлке Виноградном в Ялте, рядом с Ливадийским дворцом. Здесь представлены архитектурная концепция и визуализации корпусов."}]
+1e:["$","meta","11",{"property":"og:url","content":"https://efimov-work.github.io/livadia/about/"}]
+1f:["$","meta","12",{"property":"og:site_name","content":"Новая Ливадия"}]
+20:["$","meta","13",{"property":"og:locale","content":"ru_RU"}]
+21:["$","meta","14",{"property":"og:image","content":"https://efimov-work.github.io/livadia/assets/images/complex-day.webp"}]
+22:["$","meta","15",{"property":"og:image:alt","content":"Визуализация корпусов среди зелени"}]
+23:["$","meta","16",{"property":"og:type","content":"website"}]
+24:["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}]
+25:["$","meta","18",{"name":"twitter:title","content":"О комплексе | Новая Ливадия"}]
+26:["$","meta","19",{"name":"twitter:description","content":"«Новая Ливадия» расположена в посёлке Виноградном в Ялте, рядом с Ливадийским дворцом. Здесь представлены архитектурная концепция и визуализации корпусов."}]
+27:["$","meta","20",{"name":"twitter:image","content":"https://efimov-work.github.io/livadia/assets/images/complex-day.webp"}]
+28:["$","meta","21",{"name":"twitter:image:alt","content":"Визуализация корпусов среди зелени"}]
+29:["$","link","22",{"rel":"icon","href":"/livadia/icon.svg?490a018b38b219b1","type":"image/svg+xml","sizes":"any"}]
+2a:["$","$L32","23",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+31:null
+2e:true
+d:C
+2d:0
+f:"$undefined"
+c:"$undefined"
+2c:"$undefined"
+17:"$undefined"
