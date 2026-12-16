@@ -4,4 +4,4 @@
 :HL["/livadia/_next/static/css/6e6bfe72791aa9c7.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"j4psJJec_M30CtXXJV-Mm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"zHUztmgpMEzvKYasuGChi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
